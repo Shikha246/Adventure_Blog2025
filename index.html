@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1 class="logo">ADVENTURE</h1>
+        <ul class="nav-links">
+            <li class="active"><a href="#">Home</a></li>
+             <li><a href="#explore_sec">Explore</a></li>
+            <li><a href="#tours_sec">Tours</a></li>
+           
+            <li><a href="#footer_sec">About</a></li>
+            <li class="ctn"><a href="#">Contact</a></li>
+        </ul>
+        <img src="./img/menu-btn.png" alt="" class="menu-btn">
+    </nav>
+    <header>
+        <div class="header-content">
+            <h2>
+                Explore The Colorful World
+            </h2>
+            <div class="line"></div>
+            <h1>A WONDERFUL GIFT</h1>
+            <a href="#" class="ctn">Learn More</a>
+        </div>
+    </header>
+
+    <!-- Events -->
+    <section class="events">
+        <div class="title">
+            <h1>Upcoming Events</h1>
+            <div class="line"></div>
+        </div>
+        <!-- manjoot code has to start here -->
+        <div class="row">
+            <div class="col">
+                <img src="./img/img1.png" alt="">
+                <h4>Everest Camp Trek</h4>
+                <p>The Everest Camp Trek offers an unforgettable adventure through the heart of the Himalayas. Trekkers are treated to breathtaking views of snow-capped peaks, serene valleys, and charming Sherpa villages. Along the way, you’ll experience the unique culture, warm hospitality, and rich traditions of the region. The trek is perfect for both beginners and experienced hikers seeking a blend of challenge and natural beauty. Every step brings you closer to the majestic Everest, making it a journey of both adventure and self-discovery. Whether it’s the sunrise over the mountains or the peaceful trails, the Everest Camp Trek promises memories that last a lifetime.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div>
+            
+            <div class="col">
+                <img src="./img/img2.png" alt="">
+                <h4>Walking Holidays</h4>
+                <p>Walking holidays are the perfect way to combine travel with fitness and exploration. They allow you to discover scenic landscapes, charming villages, and hidden trails at a relaxed pace. Each step offers a chance to connect with nature, breathe in fresh air, and enjoy the simplicity of the outdoors. From coastal paths to mountain routes, there’s a walking holiday for every type of adventurer. It’s not just a journey, but an experience that refreshes the mind, body, and soul. Whether alone, with friends, or family, walking holidays create memories that last a lifetime.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <section id="explore_sec" class="explore">
+        <div class="explore-content">
+            <h1>EXPLORE THE WORLD</h1>
+            <div class="line"></div>
+            <p>Exploring the world is more than just visiting new places; it’s about experiencing different cultures, cuisines, and ways of life. Every journey opens your eyes to new perspectives and unforgettable adventures. From bustling cities to tranquil landscapes, there’s a story waiting to be discovered at every corner. Traveling helps you grow, learn, and create memories that last a lifetime. Whether it’s a short trip or a long expedition, the world is full of wonders ready to be explored. Adventure, curiosity, and discovery await those who dare to step beyond their comfort zone.</p>
+            <a href="#" class="ctn">Learn More</a>
+        </div>
+    </section>
+    <section id="tours_sec" class="tours">
+        <div class="row">
+            <div class="col content-col">
+                <h1>UPCOMING TOURS & DESTINATION</h1>
+                <p>Discover the most exciting upcoming tours and destinations for your next adventure. From exotic beaches to majestic mountains, there’s something for every traveler. Stay ahead with the latest travel trends and explore hidden gems around the world. Whether you’re seeking relaxation, culture, or adventure, these destinations promise unforgettable experiences. Planning ahead means more time to enjoy every moment and make memories that last a lifetime. Get ready to pack your bags and embark on journeys that inspire and excite.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div>
+            <div class="col image-col">
+                <div class="image-gallery">
+                    <img src="./img/img3.png" alt="">
+                    <img src="./img/img4.png" alt="">
+                    <img src="./img/img5.png" alt="">
+                    <img src="./img/img6.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- <section id="footer_sec" class="footer">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut architecto corporis iusto perferendis possimus saepe nihil pariatur consequatur omnis quo!</p> -->
+        <!-- Contact Section -->
+<section id="contact" style="padding:50px 20px; background:#f9f9f9; font-family:Arial, sans-serif;">
+  <h2 style="text-align:center; color:#333;">Get in Touch</h2>
+  <p style="text-align:center; color:#555; max-width:600px; margin:10px auto 40px;">
+    We’d love to hear from you! Whether you have questions, suggestions, or want to collaborate, fill out the form below and we’ll get back to you as soon as possible.
+  </p>
+
+  <form action="https://formspree.io/f/mldwpkdy" method="POST" style="max-width:600px; margin:0 auto; display:flex; flex-direction:column; gap:15px;">
+    
+    <input type="text" name="name" placeholder="Your Name" required 
+           style="padding:10px; border:1px solid #ccc; border-radius:5px; font-size:16px;">
+
+    <input type="email" name="email" placeholder="Your Email" required 
+           style="padding:10px; border:1px solid #ccc; border-radius:5px; font-size:16px;">
+
+    <textarea name="message" rows="5" placeholder="Your Message" required 
+              style="padding:10px; border:1px solid #ccc; border-radius:5px; font-size:16px;"></textarea>
+
+    <button type="submit" 
+            style="padding:12px; background:#007BFF; color:white; border:none; border-radius:5px; font-size:16px; cursor:pointer;">
+      Send Message
+    </button>
+
+  </form>
+
+  <p style="text-align:center; color:#777; margin-top:30px;">
+    Or reach us directly at <a href="mailto:ramrakhyani.shikha@gmail.com">ramrakhyani.shikha@gmail.com</a>
+  </p>
+</section>
+        <!-- <p>Copyright @ 2025 Outdoor Adventure</p>
+    </section> -->
+    <script>
+ const menuBtn = document.querySelector('.menu-btn');
+  const navlinks = document.querySelector('.nav-links');
+
+  // Toggle mobile menu
+  menuBtn.addEventListener('click', () => {
+    navlinks.classList.toggle('mobile-menu');
+  });
+
+  // Collapse menu when any link is clicked
+  const navItems = document.querySelectorAll('.nav-links li a');
+  navItems.forEach(item => {
+    item.addEventListener('click', () => {
+      if (navlinks.classList.contains('mobile-menu')) {
+        navlinks.classList.remove('mobile-menu');
+      }
+    });
+  });
+</script>
+</body>
+
+</html>
